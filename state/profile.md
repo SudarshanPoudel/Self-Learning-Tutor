@@ -8,7 +8,6 @@ Run the `tutor-init` skill to fill in or change the top three sections.
 
 ## Identity
 - Name: *(not yet configured)*
-- Pronouns: *(not yet configured — default they/them)*
 
 ## Background
 *(role, years, what they build day to day, relevant prior study)*

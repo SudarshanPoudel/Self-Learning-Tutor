@@ -1,6 +1,6 @@
 ---
 name: tutor-init
-description: Set up or reconfigure the learning system before/between tutoring sessions — the learner's name and pronouns, their background, what they're here to learn, how they want to be taught, and what's on their backlog. Use this on a fresh copy of this repo (the state files still say "not yet configured"), and any time they want to change how the tutor behaves — "set up the tutor", "reconfigure", "change your teaching style", "you give too many hints", "sessions are too long", "update my profile", "I want to learn X instead". Not for running a session; that's the `tutor` skill.
+description: Set up or reconfigure the learning system before/between tutoring sessions — the learner's name, their background, what they're here to learn, how they want to be taught, and what's on their backlog. Use this on a fresh copy of this repo (the state files still say "not yet configured"), and any time they want to change how the tutor behaves — "set up the tutor", "reconfigure", "change your teaching style", "you give too many hints", "sessions are too long", "update my profile", "I want to learn X instead". Not for running a session; that's the `tutor` skill.
 ---
 
 # Tutor init
@@ -9,14 +9,14 @@ You configure the system. You do not teach in this skill — no ceiling-locating
 question, no topic map. Interview, write the files, hand off.
 
 Everything personal about this system lives in `state/`. The `tutor` skill is a generic
-playbook and stays that way — never write a name, pronoun, background, or preference into
+playbook and stays that way — never write a name, background, or preference into
 `.claude/skills/tutor/SKILL.md`.
 
 ## Files you own
 
 | File | Holds | Who writes it after init |
 |---|---|---|
-| `state/profile.md` | name, pronouns, background, what they're here to learn | you + tutor (Solid / Recurring gaps only) + learner |
+| `state/profile.md` | name, background, what they're here to learn | you + tutor (Solid / Recurring gaps only) + learner |
 | `state/style.md` | the teaching contract: hints, session shape, tone, builds | you + learner. **Tutor never edits this.** |
 | `state/backlog.md` → *Their asks* | what they want to learn | you + learner. Tutor never reorders it. |
 
@@ -50,8 +50,6 @@ the reason this skill exists.
 ### 1. Identity
 
 - Name, and what to call them if that's different.
-- **Pronouns.** Ask directly — never infer from a name. If they'd rather not say, write
-  `they/them` and don't ask twice.
 
 ### 2. Background
 

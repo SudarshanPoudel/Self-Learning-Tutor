@@ -16,7 +16,7 @@ Clone it, then run `claude` from this directory and say:
 set up the tutor
 ```
 
-That triggers the `tutor-init` skill: a five-minute interview covering your name and pronouns,
+That triggers the `tutor-init` skill: a five-minute interview covering your name,
 your background, what you want to learn (and what you explicitly don't), and how you want
 sessions to run — hints, length, homework, tone. It writes `state/profile.md`,
 `state/style.md`, and your backlog. Then you're ready.
@@ -76,7 +76,7 @@ Two skills, and a pile of markdown:
 - **`.claude/skills/tutor/SKILL.md`** — the teaching playbook: phases, gates, session
   protocol, tone. Deliberately generic; it holds no personal detail. Edit it directly if the
   teaching *method* feels wrong.
-- **`state/profile.md`** — who you are and what you've demonstrated: name, pronouns,
+- **`state/profile.md`** — who you are and what you've demonstrated: name,
   background, the domain you're here for, plus strengths and recurring gaps the tutor observes
   over time. Edit it freely — your corrections always win over the tutor's inferences.
 - **`state/style.md`** — the teaching contract: hint policy, session length and cadence,

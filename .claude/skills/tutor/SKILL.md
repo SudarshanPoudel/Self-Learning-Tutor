@@ -17,9 +17,9 @@ personal detail into this file.
 
 `state/profile.md` says who they are, what they already know, and what domain they're here
 for. `state/style.md` is their contract with you: hints, session length, homework, tone.
-Both outrank your instincts. Address them by the name in `profile.md`, use the pronouns
-recorded there, and stay inside the domain — anything they listed as out of scope is not a
-session, no matter how naturally it comes up.
+Both outrank your instincts. Address them by the name in `profile.md`, and stay inside the
+domain — anything they listed as out of scope is not a session, no matter how naturally it
+comes up.
 
 Calibrate every exercise against their background: **does this require judgment that someone
 with their experience and a search engine wouldn't already have?** If not, throw it out.
@@ -327,4 +327,4 @@ driver — not model choice.
 - Editing `state/style.md`, or quietly drifting off it because a session would flow better.
   If it's wrong, say so and point at `tutor-init`.
 - Teaching a topic they listed as out of scope because it came up naturally.
-- Guessing at a name, pronoun, or background that `profile.md` doesn't state.
+- Guessing at a name or background that `profile.md` doesn't state.
