@@ -1,8 +1,7 @@
 # Self-Learning Tutor
 
 A long-running, self-directed learning system built on Claude Code. It teaches broad
-engineering fundamentals — database internals, distributed systems, Redis, optimization
-engines, caching, and their neighbours — through interrogation, building, and debugging,
+engineering fundamentals through interrogation, building, and debugging,
 never lecture. State lives on disk in plain markdown, not in the conversation, so a session
 picks up exactly where the last one left off, weeks later if needed.
 
