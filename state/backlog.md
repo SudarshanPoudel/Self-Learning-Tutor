@@ -1,12 +1,8 @@
 # Backlog
 
 ## Their asks
-*(The learner's own list. Tutor never edits or reorders this.)*
-- Database internals
-- Distributed systems
-- Redis internals
-- Optimization engines
-- Caching
+*(The learner's own list. Tutor never edits or reorders this. Seeded by `tutor-init`.)*
+- *(not yet configured)*
 
 ## Tutor proposals
 *(gaps observed while teaching. Needs their approval before becoming a topic. Max 5.)*
